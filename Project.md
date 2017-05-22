@@ -27,5 +27,5 @@ Amazon MWS offers several APIs, and i will use the following:
 ## Relations with other users
 1. A buyer can read and comment reviews of other buyers for a product.
 2. A seller can read and reply reviews of buyers for their product.
-##Relations with domain objects
+## Relations with domain objects
 1.
