@@ -8,12 +8,10 @@ Amazon MWS offers several APIs, and i will use the following:
 1. Products
 2. Oders
 3. Inventory
-4. Category
 ## Relation with other objects
-1. Each product has zero to one order and category.
+1. Each product has zero to one order.
 2. Each oder has one to many products.
 3. Each Inventory has zero to  many products.
-4. Each Category has many products.
 # Human Users
 1. seller
 2. buyer
@@ -28,4 +26,5 @@ Amazon MWS offers several APIs, and i will use the following:
 1. A buyer can read and comment reviews of other buyers for a product.
 2. A seller can read and reply reviews of buyers for their product.
 ## Relations with domain objects
-1.
+1. A seller can upload inventory, retrieve orders, and sell products.
+2. A buyer can search, buy and review a product, view and cancel his orders.
