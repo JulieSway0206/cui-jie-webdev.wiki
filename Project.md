@@ -1,4 +1,4 @@
-I am going to build an online store application. And the APIs i will use are from Amazon Marketplace Web Service (Amazon MWS).
+I am going to build an online store application called. And the APIs i will use are from Amazon Marketplace Web Service (Amazon MWS).
 # Introduction to Amazon MWS API
 Amazon MWS offers several APIs, and i will use the following:
 1. Feeds API: The Amazon MWS Feeds API lets you upload inventory and order data to Amazon.
@@ -9,7 +9,7 @@ Amazon MWS offers several APIs, and i will use the following:
 2. Oders
 3. Inventory
 4. Category
-# Relation with other objects
+## Relation with other objects
 1. Each product has zero to one order and category.
 2. Each oder has one to many products.
 3. Each Inventory has zero to  many products.
@@ -19,7 +19,13 @@ Amazon MWS offers several APIs, and i will use the following:
 2. buyer
 3. admin
 4. anonymous user
-# Goals the users can accomplish
-1. A seller can upload inventory and order data to Amazon, stay up-to-date on the availability of seller's inventory, retrieve order information, reply the reviews of customers.
-2. A buyer can search for products, add to a shopping list, checkout, view their orders, cancel an order, review products.
+## Goals the users can accomplish
+1. A seller can create and make description and price for their products on my application, upload inventory and order data to Amazon, stay up-to-date on the availability of seller's inventory, retrieve order information, reply the reviews of customers.
+2. A buyer can search for products on Amazon, add to a shopping list, checkout, view their orders, cancel an order, review products.
 3. A admin can CRUD (Create/Read/Update/Delete) sellers and buyers, CRUD online orders, favorite products.
+4. An anonymous users can search for products, view product details, read product reviews.
+## Relations with other users
+1. A buyer can read and comment reviews of other buyers for a product.
+2. A seller can read and reply reviews of buyers for their product.
+##Relations with domain objects
+1.
