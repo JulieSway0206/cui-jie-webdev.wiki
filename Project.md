@@ -10,10 +10,12 @@ The online store application i am going to work on is a selling platform for peo
 1. Products
 2. Oders
 3. Inventory
+4. Review
 ## Relation with other objects
-1. Each product has zero to one order.
-2. Each oder has one to many products.
-3. Each Inventory has zero to  many products.
+1. Each product has zero to many orders, zero to many reviews.
+2. Each oder can contain many items (each item corresponds to one product), so each order has one product.
+3. Each Inventory has one product.
+4. Each review is about one product.
 # Human Users
 1. seller
 2. buyer
@@ -28,5 +30,5 @@ The online store application i am going to work on is a selling platform for peo
 1. A buyer can read and comment reviews of other buyers for a product.
 2. A seller can read and reply reviews of buyers for their product.
 ## Relations with domain objects
-1. A seller can upload inventory, retrieve orders, and sell products.
+1. A seller can upload inventory, retrieve orders, and sell products, reply reviews.
 2. A buyer can search, buy and review a product, view and cancel his orders.
