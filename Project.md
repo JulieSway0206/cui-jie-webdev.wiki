@@ -12,8 +12,8 @@ The online store application i am going to work on is a selling platform for peo
 3. Inventory
 4. Review
 ## Relation with other objects
-1. Each product has zero to many orders, zero to many reviews.
-2. Each oder can contain many items (each item corresponds to one product), so each order has one product.
+1. Each product has zero to many orders, zero to many reviews, one inventory.
+2. Each order has one to many products.
 3. Each Inventory has one product.
 4. Each review is about one product.
 # Human Users
