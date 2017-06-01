@@ -1,2 +1,2 @@
 # Class Diagram
-![](https://ibb.co/gGR7dF)
+https://ibb.co/gGR7dF
