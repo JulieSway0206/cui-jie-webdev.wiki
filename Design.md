@@ -1,2 +1,2 @@
 # Class Diagram
-web-project - Page 1.png
+![](https://ibb.co/gGR7dF)
