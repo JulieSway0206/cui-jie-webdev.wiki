@@ -3,4 +3,5 @@ I am implemented the book Information Page, an instance of a list of domain obje
 # Books of a certain search text (Book Information Page)
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/operationhome.png)
 https://cui-jie-webdev.herokuapp.com/project/index.html#!/operation
-1. According to Google 
+1. According to Google Books APIs, you can retrieve books by their title, author, ISBN, etc. And you can get a dozen of information about a particular book. After clicking on search button, a list of books with their detailed information are shown.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/bookinfo.png)
