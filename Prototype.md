@@ -26,3 +26,5 @@ In the top of this page, the buyer can fill out the request form and send the bu
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sendbuy.png)
 Now let us go to Dan's orders page by clicking the green orders button on the left side of his profile page.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/profile.png)
+Now you can see all the orders of him with different status.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/buyerorder.png)
