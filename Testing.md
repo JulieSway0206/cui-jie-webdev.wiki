@@ -44,4 +44,14 @@ A user views all domain objects related to the user:
 # Test vii: a domain object related to another domain object:
 ## Test Example
 1. an order only contains one book, i have introduced this for several times until now.
-# Test viii: An admin creates a user
+# Test viii: An admin CRUD
+## Test Example
+1. After logged in as admin, the first landing page is admin page, which you can choose what you wanna manage.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/admin.png)
+2. Clicking Users, admin can manage all the users of this website.
+3. An admin can fill the corresponding input field and clicks the plus button to create a user.
+4. after admin navigates to the admin-user page, all the users will be listed there.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/adminuser.png)
+5. clicking the edit pencil button of a user, this user's property will be shown in the input field, and then you can edit the user, after clicking ok button the user is updated.PS: if you edit a role, be sure to enter character like the placeholder.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/adminselected.png)
+#If you have any other questions or suggestion about my project, please let me know, thanks!!
