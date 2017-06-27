@@ -43,3 +43,5 @@ A user views all domain objects related to the user:
 #### Please check Prototype wiki for more detailed steps with screenshots!!
 # Test vii: a domain object related to another domain object:
 ## Test Example
+1. an order only contains one book, i have introduced this for several times until now.
+# Test viii: An admin creates a user
