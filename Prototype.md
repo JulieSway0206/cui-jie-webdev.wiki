@@ -24,3 +24,5 @@ After clicking the check this book button he enters to the book details page, wh
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/bothinfobook.png)
 In the top of this page, the buyer can fill out the request form and send the buying request to this book's seller.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sendbuy.png)
+Now let us go to Dan's orders page by clicking the green orders button on the left side of his profile page.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/profile.png)
