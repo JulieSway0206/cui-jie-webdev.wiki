@@ -4,3 +4,5 @@ Dan is a buyer in my website and he can click the Books tab in the navbar and se
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/seller.png)
 After clicking the username of the seller, which is Alice here, he can see all the books this user sells on this website as a seller. And if Dan is interested in the books of this seller and wanna follow Alice, he can click the green follow button to follow Alice.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/follow.png)
+If Dan wanna see all the sellers he follows, he can go to the profile page, and click the green following button on the left side to check those followed sellers.
+https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/buyerfollow.png
