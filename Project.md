@@ -21,7 +21,7 @@ The online bookstore application i am going to work on is a book selling platfor
 3. admin
 4. anonymous user
 ## Goals the users can accomplish
-1. A seller can create and make description and price for their products on my application, upload inventory and order data to Amazon, stay up-to-date on the availability of seller's inventory, retrieve order information, reply the reviews of customers.
+1. A seller can create and make description and price for their books on my application, upload inventory and manage orders, stay up-to-date on the availability of seller's inventory, retrieve order information.
 2. A buyer can search for products on Amazon, add to a shopping list, checkout, view their orders, cancel an order, review products.
 3. A admin can CRUD (Create/Read/Update/Delete) sellers and buyers, CRUD online orders, favorite products.
 4. An anonymous users can search for products, view product details, read product reviews.
