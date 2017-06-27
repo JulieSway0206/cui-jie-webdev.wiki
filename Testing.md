@@ -33,3 +33,13 @@ A user views all domain objects related to the user:
 1. After logged in as dan(a buyer), the landing page is his profile page, you can see three green buttons on the left side of the profile page(profile, following, orders). Clicking on the green following button, dan can see all the sellers he follows. Please checking Prototype wiki again for this functionality.
 2. Clicking the green orders button on the left of his profile page, he can list all the orders. If the request is accepted by the seller, the status of the order will change from pending to shipping, otherwise, it will shows as "rejected", and the buyer can choose to delete the order. If the buyer clicked "received", the order will be deleted from the order list of buyer.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/buyerorderstatus.png)
+# Test v: a user views all domain objects related to the user:
+## Test Example
+1. a buyer can see all the sellers he follows clicking the following button in the profile page. Please check the Prototype wiki with screenshot.
+# Test vi: a user related to a domain object:
+## Test Example
+1. a buyer can buy a book
+2. a seller can add a book
+####Please check Prototype wiki for more detailed steps with screenshots!!
+# Test vii: a domain object related to another domain object:
+## Test Example
