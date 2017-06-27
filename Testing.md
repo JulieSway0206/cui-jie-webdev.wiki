@@ -29,3 +29,5 @@ A user views all domain objects related to the user:
 1. After logged in as alice(a seller), the landing page is her profile page, you can see three green buttons on the left side of the profile page(profile, books, orders). Clicking on the green books button, alice can see all the books she adds that sells on this website. Please checking Prototype wiki again for this functionality.
 2. Clicking the green orders button on the left of her profile page, she can list all the buying request from her buyers, and she can manipulate the order(accept, decline). For a new order, if she clicks "accept" on the right side of the order, the status of this order will be shipping for both the seller and the buyer. If she clicks "decline", which means rejecting this order, this order will be deleted from her list of orders, and from the buyer side, the status of this order will show as "reject".PS: the seller can only accept an order if the inventory uploaded on the book edit page is not less than the quantity of the buyer's order(buying request).
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/orderstatus.png)
+### Buyer
+1. 
