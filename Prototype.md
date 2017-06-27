@@ -6,3 +6,4 @@ After clicking the username of the seller, which is Alice here, he can see all t
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/follow.png)
 If Dan wanna see all the sellers he follows, he can go to the profile page, and click the green following button on the left side to check those followed sellers.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/buyerfollow.png)
+If Dan doesn't want to follow a seller, he can click the 
