@@ -18,3 +18,5 @@ After clicking add book button, she enters to the update book page, there she ca
 After she adds a new book, anonymous user, seller user, buyer user can see the new book in the selling books page after clicking the Books button in the nav bar, and admin, can manipulate this book in admin book page.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/mainbookspage.png)
 ## Buyer Buying Book
+After logged in as Dan, he lands in his profile page, and then clicks the Books tab in the nav bar, which navigates him to the books selling page, there he can search books in several ways(Name, Author, ISBN) shown below.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/searchbook.png)
