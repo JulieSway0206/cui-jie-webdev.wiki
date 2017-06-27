@@ -14,3 +14,5 @@ After login in as Alice(a seller), the landing page is her profile page, and if 
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/addbook.png)
 After clicking add book button, she enters to the update book page, there she can also delete a book.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/bookupdate.png)
+After she adds a new book, anonymous user, seller user, buyer user can see the new book in the selling books page after clicking the Books button in the nav bar, and admin, can manipulate this book in admin book page.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/mainbookspage.png)
