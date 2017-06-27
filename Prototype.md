@@ -20,3 +20,7 @@ After she adds a new book, anonymous user, seller user, buyer user can see the n
 ## Buyer Buying Book
 After logged in as Dan, he lands in his profile page, and then clicks the Books tab in the nav bar, which navigates him to the books selling page, there he can search books in several ways(Name, Author, ISBN) shown below.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/searchbook.png)
+After clicking the check this book button he enters to the book details page, which introduces buyers book information both from google books provided by GOOGLE BOOKS API and the seller.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/bothinfobook.png)
+In the top of this page, the buyer can fill out the request form and send the buying request to this book's seller.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sendbuy.png)
