@@ -1,6 +1,6 @@
 I am going to build an online bookstore application called Delightreads. And the APIs i will use are from Google Books APIs.
 # Introduction to Google Books APIs
-Google Books APIs offer two individual APIs:
+Google Books APIs offer two individual APIs, and i am gonna use the first one:
 1. Books API v1: Google books has a mission to digitize the world's book content and make it more discoverable on the Web. The Books API is a way to search and access that content.
 2. Fulfillment Inventory API: The Fulfillment Inventory API can help you stay up-to-date on the availability of your inventory in Amazon's fulfillment network.
 4. Embedded Viewer API: The Embedded API lets you embed book content from Google Books directly in your web pages with JavaScript.
