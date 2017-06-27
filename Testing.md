@@ -7,4 +7,5 @@
 ## Test Example
 A buyer follows a seller he is interested in:
 Please check the Prototype wiki page, i wrote this very clearly with screenshots.
-#Test i: 
+# Test ii: A user searches for list of domain objects that match a criteria
+## Test Example 
