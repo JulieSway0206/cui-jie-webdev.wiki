@@ -8,7 +8,10 @@
 A buyer follows a seller he is interested in:
 1. Please check the Prototype wiki page, i wrote this very clearly with screenshots.
 A buyer can send a buying request with a message sent out to the seller.
-1. search for a book you like and click check this book to view details of this book, fill out the request form and click send buying request button the seller can see this message in this order by clicking the photo of the book cover.
+1. search for a book you like and click check this book to view details of this book, fill out the request form and click send buying request button, then the seller can see this message in this order by clicking the photo of the book cover.
+##### Clicking the book cover in the order list of seller
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/formessage.png)
+
 # Test ii: A user searches for list of domain objects that match a criteria
 ## Test Example 
 Anonymous user, buyer, seller can search for books by Name(title), Author, ISBN:
