@@ -12,3 +12,5 @@ If Dan doesn't want to follow a seller, he can click the remove button of that s
 After login in as Alice(a seller), the landing page is her profile page, and if she clicks the green books button on the left side, she can navigate to the books page of her selling books.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sellerprofile.png)
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/addbook.png)
+After clicking add book button, she enters to the update book page, there she can also delete a book.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/bookupdate.png)
