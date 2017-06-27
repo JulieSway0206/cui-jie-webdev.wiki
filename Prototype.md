@@ -9,6 +9,7 @@ If Dan wanna see all the sellers he follows, he can go to the profile page, and 
 If Dan doesn't want to follow a seller, he can click the remove button of that seller, or click the check button and enter to the seller's books page to click the unfollow button.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sellerbooks.png)
 # User to Domain relations(Buying and Adding Book)
+## Seller Adding Book
 After login in as Alice(a seller), the landing page is her profile page, and if she clicks the green books button on the left side, she can navigate to the books page of her selling books.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sellerprofile.png)
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/addbook.png)
