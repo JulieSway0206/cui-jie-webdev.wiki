@@ -40,6 +40,6 @@ A user views all domain objects related to the user:
 ## Test Example
 1. a buyer can buy a book
 2. a seller can add a book
-####Please check Prototype wiki for more detailed steps with screenshots!!
+#### Please check Prototype wiki for more detailed steps with screenshots!!
 # Test vii: a domain object related to another domain object:
 ## Test Example
