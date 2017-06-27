@@ -8,3 +8,4 @@ If Dan wanna see all the sellers he follows, he can go to the profile page, and 
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/buyerfollow.png)
 If Dan doesn't want to follow a seller, he can click the remove button of that seller, or click the check button and enter to the seller's books page to click the unfollow button.
 ![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/sellerbooks.png)
+# User to Domain relations(Buying)
