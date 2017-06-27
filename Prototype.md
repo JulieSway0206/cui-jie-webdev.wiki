@@ -1,3 +1,4 @@
 This page will guide you on how to test the user to user and domain object relations.
 # User to User relations(Following)
-Alice is a buyer in my website and she can search for books and check books she is interested in, in the book detail page, she can check the seller's information.
+Dan is a buyer in my website and he can click the Books tab in the navbar and search for books in this website. After clicking check this book button of a particular book he may be interested in, he can see the detailed information of this book, both from the seller and google books information. books he is interested in, in the book detail page, she can check the seller's information.
+![](https://github.com/JulieSway0206/cui-jie-webdev/blob/master/image/seller.png)
