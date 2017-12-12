@@ -1,8 +1,8 @@
 # Users
 1. Anonymous user
 2. admin
-3. alice, a seller
-4. dan, a buyer 
+3. alice, a borrower
+4. bob, a lender
 # Test i: A user related to another user
 ## Test Example
 A buyer follows a seller he is interested in:
